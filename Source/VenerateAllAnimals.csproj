@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net472</TargetFramework>
+        <OutputPath>../Assemblies</OutputPath>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <LangVersion>7.3</LangVersion>
+        <DebugType>none</DebugType>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+        <RimWorldManagedPath>C:\Games\Rimworld\RimWorldWin64_Data\Managed</RimWorldManagedPath>
+
+        <HarmonyAssembliesPath>C:\Games\Rimworld\Mods\2009463077\Current\Assemblies</HarmonyAssembliesPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(RimWorldManagedPath)/Assembly-CSharp.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(RimWorldManagedPath)/UnityEngine.CoreModule.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="0Harmony">
+            <HintPath>$(HarmonyAssembliesPath)/0Harmony.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+</Project>

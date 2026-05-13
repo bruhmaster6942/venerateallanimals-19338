@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Venerate All Animals</name>
+    <author>Bluemesh</author>
+    <packageId>bluemesh.venerateallanimals</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>Makes every animal in the game — vanilla and modded — available for veneration and other animal-related precepts in the Ideology DLC.
+
+Works automatically with any mod that adds new animals. No patches or compatibility lists needed.
+
+[How it works]
+At startup, the mod ensures all animal ThingDefs pass Ideology's eligibility checks. Animals that lack wildBiome entries (the main reason modded animals are excluded from veneration) receive a zero-weight entry so they appear in the precept selection UI without actually spawning in biomes they don't belong in.
+
+A Harmony patch also broadens the precept filter itself, catching any additional restrictions beyond the wildBiome check.
+
+[Load order]
+Load after Core, Ideology, Harmony, and any animal mods.</description>
+    <modDependencies>
+        <li>
+            <packageId>ludeon.rimworld</packageId>
+            <displayName>Core</displayName>
+        </li>
+        <li>
+            <packageId>ludeon.rimworld.ideology</packageId>
+            <displayName>Ideology</displayName>
+        </li>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>ludeon.rimworld</li>
+        <li>ludeon.rimworld.ideology</li>
+        <li>brrainz.harmony</li>
+    </loadAfter>
+</ModMetaData>
